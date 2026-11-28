@@ -9319,5 +9319,31 @@
     "start_date_local": "2026-11-27T10:01:17Z",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 1085.8,
+    "elevation_gain": 52.0,
+    "id": "21153511773",
+    "moving_time": 1548.0,
+    "name": "Morning Hike",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-11-28T08:38:29Z",
+    "type": "Hike",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 1530.6,
+    "elevation_gain": 93.0,
+    "id": "21157860229",
+    "moving_time": 2429.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-11-28T14:44:39Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
