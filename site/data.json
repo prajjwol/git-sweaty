@@ -5039,6 +5039,13 @@
       "subtype": "Walk",
       "type": "Walk",
       "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 5,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11035,6 +11042,15 @@
           "distance": 1508.6,
           "elevation_gain": 50.0,
           "moving_time": 1814.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21261048847"
+          ],
+          "count": 1,
+          "distance": 382.9,
+          "elevation_gain": 0.0,
+          "moving_time": 1789.0
         }
       },
       "WeightTraining": {
@@ -11505,7 +11521,7 @@
       }
     }
   },
-  "generated_at": "2026-12-06T22:09:10.083689+00:00",
+  "generated_at": "2026-12-08T03:53:08.587396+00:00",
   "other_bucket": "OtherSports",
   "repo": "prajjwol/git-sweaty",
   "source": "strava",
