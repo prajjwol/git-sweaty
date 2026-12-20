@@ -5137,6 +5137,41 @@
       "subtype": "Walk",
       "type": "Walk",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 14,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 15,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 17,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 19,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 22,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11204,12 +11239,17 @@
         },
         "2026-12-19": {
           "activity_ids": [
-            "21396958973"
+            "21396958973",
+            "21403784184",
+            "21404230885",
+            "21404769134",
+            "21405368788",
+            "21406008835"
           ],
-          "count": 1,
+          "count": 6,
           "distance": 0.0,
           "elevation_gain": 0.0,
-          "moving_time": 899.0
+          "moving_time": 8454.0
         }
       },
       "WeightTraining": {
@@ -11689,7 +11729,7 @@
       }
     }
   },
-  "generated_at": "2026-12-19T18:57:34.699831+00:00",
+  "generated_at": "2026-12-20T18:57:51.590311+00:00",
   "other_bucket": "OtherSports",
   "repo": "prajjwol/git-sweaty",
   "source": "strava",
