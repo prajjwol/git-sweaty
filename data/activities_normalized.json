@@ -9644,5 +9644,18 @@
     "start_date_local": "2026-12-25T07:31:00Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21469224247",
+    "moving_time": 1259.0,
+    "name": "Night Yoga",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-25T21:38:00Z",
+    "type": "Yoga",
+    "year": 2026
   }
 ]
